@@ -1,7 +1,8 @@
 file2.txt
 
 00 first line
-00 csecond line
+00 dev/feature1: Second line
 00 third ffline
-00 en=line
+00 dev/feature1: EndLine
+
 
