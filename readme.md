@@ -4,4 +4,6 @@ readme.md
 
 # Second chapter
 some text
-Finish
+# Finished chapter
+last changes
+
