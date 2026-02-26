@@ -4,3 +4,8 @@
 02 third line
 02 fourth line
 
+03 on master fith line
+04 on master before reset --soft
+
+05 on master before reset --mixed
+
