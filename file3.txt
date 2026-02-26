@@ -9,3 +9,5 @@
 
 05 on master before reset --mixed
 
+06 on detached-head after reset --hard
+
